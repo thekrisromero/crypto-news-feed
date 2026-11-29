@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-28T16:45:04.671921+00:00",
+  "generated_at": "2026-11-29T01:07:00.007076+00:00",
   "lookback_days": 8,
-  "total_items": 131,
+  "total_items": 147,
   "feed_status": [
     {
       "name": "CoinDesk",
@@ -66,7 +66,7 @@
     {
       "name": "Bankless",
       "url": "https://www.bankless.com/rss",
-      "kept": 0
+      "kept": 16
     },
     {
       "name": "OpenZeppelin Blog",
@@ -80,6 +80,18 @@
     }
   ],
   "items": [
+    {
+      "source": "Decrypt",
+      "tier": 1,
+      "topics": [
+        "general"
+      ],
+      "title": "Bank of Japan Explores Bringing Stablecoins and Tokenized Finance Into Traditional Banking",
+      "summary": "Japan’s central bank is exploring how blockchain-based money could work with conventional payment systems, as officials weigh the risks of stablecoins and the potential benefits of faster settlement between banks.",
+      "link": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking",
+      "published": "2026-11-28T17:01:02+00:00",
+      "relevance_score": 2
+    },
     {
       "source": "The Defiant",
       "tier": 1,
@@ -225,6 +237,47 @@
       "relevance_score": 2
     },
     {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "DOJ Moves to Forfeit Over $1.1B in USDC From the Binance Hack",
+      "summary": "Circle can't move the frozen coins, so it's agreed to issue replacement USDC to the U.S. once a judge signs off.",
+      "link": "https://www.bankless.com/read/news/doj-moves-to-forfeit-over-1-1b-in-usdc-from-the-binance-hack",
+      "published": "2026-11-23T21:00:49+00:00",
+      "relevance_score": 2
+    },
+    {
+      "source": "The Block",
+      "tier": 1,
+      "topics": [
+        "institutional",
+        "policy",
+        "research"
+      ],
+      "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "summary": "Bezrodnykh invested in Tether around 2017 and was previously an executive and minority shareholder at Russian cybersecurity firm Kaspersky Lab.",
+      "link": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
+      "published": "2026-11-28T22:09:15+00:00",
+      "relevance_score": 1
+    },
+    {
+      "source": "The Block",
+      "tier": 1,
+      "topics": [
+        "institutional",
+        "policy",
+        "research"
+      ],
+      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "summary": "Hours after World Liberty defended the loan, massive sales on Binance pushed WLFI to record lows, and its USD1 stablecoin briefly depegged.",
+      "link": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+      "published": "2026-11-28T20:33:47+00:00",
+      "relevance_score": 1
+    },
+    {
       "source": "CoinDesk",
       "tier": 1,
       "topics": [
@@ -324,19 +377,6 @@
       "summary": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs air-defense radar feeds, munitions tracking and personnel data.",
       "link": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
       "published": "2026-11-27T17:43:29+00:00",
-      "relevance_score": 1
-    },
-    {
-      "source": "The Defiant",
-      "tier": 1,
-      "topics": [
-        "defi",
-        "smart-contracts"
-      ],
-      "title": "Argentina’s Central Bank Flags MEP, USDT Trades: Report",
-      "summary": "Industry executives told iProUP the central bank made informal recommendations to some wallets and crypto platforms. They said trading continued as usual.",
-      "link": "https://thedefiant.io/news/regulation/argentina-s-central-bank-flags-mep-usdt-trades-report",
-      "published": "2026-11-27T16:36:48+00:00",
       "relevance_score": 1
     },
     {
@@ -599,20 +639,6 @@
       "relevance_score": 1
     },
     {
-      "source": "The Block",
-      "tier": 1,
-      "topics": [
-        "institutional",
-        "policy",
-        "research"
-      ],
-      "title": "Sens. Warren, Van Hollen lead push to scrap SEC’s Regulation Crypto and innovation exemption",
-      "summary": "Sens. Warren and Van Hollen sent two letters to SEC Chair Atkins demanding he rescind the innovation exemption and Regulation Crypto.",
-      "link": "https://www.theblock.co/news/regulation/2026-11-25-warren-van-hollen-lead-push-scrap-sec-regulation-crypto-innovation-exemption-446756",
-      "published": "2026-11-25T22:20:02+00:00",
-      "relevance_score": 1
-    },
-    {
       "source": "Protos",
       "tier": 1,
       "topics": [
@@ -637,6 +663,57 @@
       "link": "https://protos.com/the-history-and-slow-death-of-dai/",
       "published": "2026-11-25T12:03:07+00:00",
       "relevance_score": 1
+    },
+    {
+      "source": "The Defiant",
+      "tier": 1,
+      "topics": [
+        "defi",
+        "smart-contracts"
+      ],
+      "title": "Fluid Restores Swaps on All Smart Collateral Pools",
+      "summary": "Smart Debt swaps remain paused, leaving borrowers without the trading fees that can offset interest on those positions.",
+      "link": "https://thedefiant.io/news/security/fluid-restores-swaps-on-all-smart-collateral-pools",
+      "published": "2026-11-28T23:48:12+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "The Defiant",
+      "tier": 1,
+      "topics": [
+        "defi",
+        "smart-contracts"
+      ],
+      "title": "World Liberty Says It Lowered WLFI Liquidation Price",
+      "summary": "Onchain records show two debt repayments on Dolomite. The Trump-linked project says the price at which its WLFI collateral can be liquidated fell from above $0.02 to about $0.0063.",
+      "link": "https://thedefiant.io/news/defi/world-liberty-says-it-lowered-wlfi-liquidation-price",
+      "published": "2026-11-28T20:39:17+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "CoinDesk",
+      "tier": 1,
+      "topics": [
+        "general",
+        "policy"
+      ],
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "summary": "",
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "published": "2026-11-28T19:06:11+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Decrypt",
+      "tier": 1,
+      "topics": [
+        "general"
+      ],
+      "title": "AI Usage Is Soaring But Spending Has Stalled. Here's What It Means",
+      "summary": "Paid AI token usage on OpenRouter has soared this year as prices plunged, but spending has barely grown since October, challenging a key assumption behind the AI infrastructure investment boom.",
+      "link": "https://decrypt.co/384204/ai-usage-soaring-spending-stalled-openrouter",
+      "published": "2026-11-28T18:01:02+00:00",
+      "relevance_score": 0
     },
     {
       "source": "CoinDesk",
@@ -1088,19 +1165,6 @@
       "summary": "Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher.",
       "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "2026-11-27T16:48:51+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "The Defiant",
-      "tier": 1,
-      "topics": [
-        "defi",
-        "smart-contracts"
-      ],
-      "title": "XRP Ledger Lending Clears Vote Threshold, Eyes Dec. 11",
-      "summary": "Both lending amendments drew 29 yes votes in XRPSCAN’s tally. The vaults that would fund the loans could go live Dec. 9 if their support holds.",
-      "link": "https://thedefiant.io/news/defi/xrp-ledger-lending-clears-vote-threshold-eyes-dec-11",
-      "published": "2026-11-27T16:47:04+00:00",
       "relevance_score": 0
     },
     {
@@ -1567,6 +1631,19 @@
       "relevance_score": 0
     },
     {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "🏴 Thankful for Onchain Privacy Experiments",
+      "summary": "How Tacit's new onchain app taps Tornado Cash's crowd in style.",
+      "link": "https://www.bankless.com/read/thankful-for-onchain-privacy-experiments-newsletter",
+      "published": "2026-11-26T13:00:00+00:00",
+      "relevance_score": 0
+    },
+    {
       "source": "Protos",
       "tier": 1,
       "topics": [
@@ -1615,31 +1692,6 @@
       "summary": "",
       "link": "https://www.coindesk.com/markets/2026/11/26/major-crypto-trading-firm-auros-is-winding-down-operations-sources",
       "published": "2026-11-26T11:27:50+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Decrypt",
-      "tier": 1,
-      "topics": [
-        "general"
-      ],
-      "title": "New York Wins $1.37B Judgment Against NovaTech Founders Who Fled the US",
-      "summary": "The couple fled the U.S. before a default ruling in 2025, so victims of the scheme may struggle to recover their money.",
-      "link": "https://decrypt.co/384025/new-york-wins-1-37b-judgment-against-novatech-founders-who-fled-the-us",
-      "published": "2026-11-26T11:25:58+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "CoinDesk",
-      "tier": 1,
-      "topics": [
-        "general",
-        "policy"
-      ],
-      "title": "Bitcoin little changed, DeFi tokens lead the bounce as U.S. marks Thanksgiving",
-      "summary": "",
-      "link": "https://www.coindesk.com/markets/2026/11/26/bitcoin-little-changed-defi-tokens-lead-the-bounce-as-u-s-marks-thanksgiving",
-      "published": "2026-11-26T11:17:22+00:00",
       "relevance_score": 0
     },
     {
@@ -1699,6 +1751,19 @@
       "relevance_score": 0
     },
     {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "Inside tacit.wei, the App Behind Tacit's Breakout",
+      "summary": "How Tacit's new onchain app taps into Tornado Cash, and why that's a clever privacy unlock.",
+      "link": "https://www.bankless.com/read/inside-tacit-wei-the-app-behind-tacits-breakout",
+      "published": "2026-11-26T05:23:11+00:00",
+      "relevance_score": 0
+    },
+    {
       "source": "The Block",
       "tier": 1,
       "topics": [
@@ -1727,29 +1792,68 @@
       "relevance_score": 0
     },
     {
-      "source": "The Block",
-      "tier": 1,
+      "source": "Bankless",
+      "tier": 6,
       "topics": [
-        "institutional",
-        "policy",
-        "research"
+        "smart-contracts",
+        "defi"
       ],
-      "title": "LayerZero adds Samsung Card, Kakao Pay, ZAN as validators for upcoming Zero blockchain",
-      "summary": "Zero uses ZK proofs to separate execution from verification, removing a layer of redundancy by leaving validators to only verify the proofs.",
-      "link": "https://www.theblock.co/news/business/2026-11-25-layerzero-kakaopay-samsung-446770",
-      "published": "2026-11-26T02:22:43+00:00",
+      "title": "🏴 Model Proofs Aren't Ready Yet",
+      "summary": "Cryptography can prove which model answered a short question, but not the work people actually send.",
+      "link": "https://www.bankless.com/read/model-proofs-arent-ready-yet-newsletter",
+      "published": "2026-11-25T21:56:54+00:00",
       "relevance_score": 0
     },
     {
-      "source": "Decrypt",
-      "tier": 1,
+      "source": "Bankless",
+      "tier": 6,
       "topics": [
-        "general"
+        "smart-contracts",
+        "defi"
       ],
-      "title": "China's Google Just Released Its Fast New AI Model for Free",
-      "summary": "Baidu has released the weights of its new high-speed reasoning model, giving developers a commercially usable alternative to proprietary AI services from OpenAI, Google, and Anthropic",
-      "link": "https://decrypt.co/384015/china-google-released-fast-new-ai-model-free-baidu-ernie",
-      "published": "2026-11-25T22:38:09+00:00",
+      "title": "Model Proofs Aren't Ready Yet",
+      "summary": "Cryptography can prove which model answered a short question, but not the work people actually send.",
+      "link": "https://www.bankless.com/read/model-proofs-aren-t-ready-yet",
+      "published": "2026-11-25T21:40:38+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "Fidelity Files for a Spot Chainlink ETF",
+      "summary": "The proposed FLNK fund would hold LINK directly, skip staking, and list on Nasdaq.",
+      "link": "https://www.bankless.com/read/news/fidelity-files-for-a-spot-chainlink-etf",
+      "published": "2026-11-25T20:09:12+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "Coinbase Is Buying Back COIN Again as Shares Slide",
+      "summary": "CEO Brian Armstrong didn't disclose the size, and his own 10b5-1 sale plan is now in its window.",
+      "link": "https://www.bankless.com/read/news/coinbase-is-buying-back-coin-again-as-shares-slide",
+      "published": "2026-11-25T20:07:38+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "Lighter Opens Its EVM Devnet to All Developers",
+      "summary": "Any developer can now deploy contracts that read and trade against Lighter's order book, though the devnet still runs on mocked ZK proofs.",
+      "link": "https://www.bankless.com/read/news/lighter-opens-its-evm-devnet-to-all-developers",
+      "published": "2026-11-25T19:58:06+00:00",
       "relevance_score": 0
     },
     {
@@ -1776,6 +1880,110 @@
       "summary": "Depending on who you ask, shares of privately-held XRP company Ripple were worth either $90.10 or $300 on September 30. The post Ripple was worth both $90.10 and $300 per share on September 30 appeared first on Protos .",
       "link": "https://protos.com/ripple-was-worth-both-90-10-and-300-per-share-on-september-30/",
       "published": "2026-11-25T14:07:11+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "🏴 Venice and the Fear Trade",
+      "summary": "VVV is developing a habit of rallying when people lose faith in the companies handling their AI.",
+      "link": "https://www.bankless.com/read/venice-and-the-fear-trade-newsletter",
+      "published": "2026-11-24T21:05:22+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "The Fear Trade",
+      "summary": "VVV is developing a habit of rallying when people lose faith in the companies handling their AI.",
+      "link": "https://www.bankless.com/read/the-fear-trade",
+      "published": "2026-11-24T20:47:48+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "Ansem Blames Bullpen Breach for $2.57M Wallet Drain",
+      "summary": "Bullpen confirmed a breach of early-beta accounts, Ansem's included, as the drained funds were swapped into Bitcoin.",
+      "link": "https://www.bankless.com/read/news/ansem-blames-bullpen-breach-for-2-57m-wallet-drain",
+      "published": "2026-11-24T20:46:09+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "Aave Horizon Adds Neuberger's High-Yield HINC Fund as Collateral",
+      "summary": "Billed as Horizon's first sub-investment-grade collateral, HINC lists at a 55% LTV with a roughly $10M cap.",
+      "link": "https://www.bankless.com/read/news/aave-horizon-adds-neubergers-high-yield-hinc-fund-as-collateral",
+      "published": "2026-11-24T20:43:19+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "Gemini Now Lets Users Deposit ZEC to Shielded Addresses",
+      "summary": "Paired with its Ironwood withdrawals, ZEC can now move in and out of Gemini shielded, though deposits are still KYC'd.",
+      "link": "https://www.bankless.com/read/news/gemini-now-lets-users-deposit-zec-to-shielded-addresses",
+      "published": "2026-11-24T20:40:58+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "Derive Lists Options on Anthropic, Oil, and the S&P 500",
+      "summary": "The onchain options leader added Anthropic, WTI crude, and two major stock indexes, though early open interest is small.",
+      "link": "https://www.bankless.com/read/news/derive-lists-options-on-anthropic-oil-and-the-sp-500",
+      "published": "2026-11-23T21:06:28+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "Sky Co-Founder Apologizes for Big Loan Behind stUSDS Freeze",
+      "summary": "He repaid $3M and called the loan a mistake, while three Korean exchanges flagged SKY and USDS.",
+      "link": "https://www.bankless.com/read/news/sky-co-founder-apologizes-for-77m-loan-behind-stusds-freeze",
+      "published": "2026-11-23T21:04:06+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "Bankless",
+      "tier": 6,
+      "topics": [
+        "smart-contracts",
+        "defi"
+      ],
+      "title": "What Held Up While Bitcoin Fell",
+      "summary": "Five of crypto's most watched tokens beat BTC during the selloff. Four of them make money, and three are AI plays.",
+      "link": "https://www.bankless.com/read/what-held-up-while-bitcoin-fell",
+      "published": "2026-11-23T20:15:31+00:00",
       "relevance_score": 0
     }
   ]
