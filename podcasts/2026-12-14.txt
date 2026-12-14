@@ -1,0 +1,75 @@
+Welcome to your weekly Crypto Custody and Treasury briefing for the week of December fourteenth, twenty twenty-six. This one covers December seventh through the fourteenth.
+
+Quantum risk ran through almost everything this week, and for once it came as deadlines, fund movements, analyst downgrades and protocol roadmaps rather than research papers. Alongside it came a real wallet bug at Ledger, a final stablecoin rule from the F D I C, and more movement on tokenized stocks.
+
+Here are the three things worth remembering.
+
+First, quantum migration turned into an operations project. Coinbase said it will move all stored Bitcoin into single-use wallets by January nineteenth, and eighty-five percent of its assets by the end of February. According to Chainalysis data reported by CoinTelegraph, holders moved about thirty billion dollars of Bitcoin out of quantum-vulnerable addresses in a single week. W B T C started moving its reserves. And eighty-three crypto firms signed a Blockchain Association letter committing to publish post-quantum roadmaps. For us, the so what is simple. Clients are going to ask for our plan and our dates, probably before the holidays are over. We need a published roadmap and a workflow for rotating client addresses in bulk.
+
+Second, the urgent key risk right now is buggy signing code, not quantum hardware. Ledger confirmed a flaw in older versions of its Bitcoin app affecting Taproot addresses, and then found seven more apps affected. Separately, the New York Times reported that A I labs found a non-quantum attack on a weaker version of elliptic curve cryptography. The action item is to get a written statement from every signing vendor we depend on, our M P C library, our H S M firmware, and any hardware wallets, on Taproot and nonce handling. This sprint, ideally.
+
+Third, the GENIUS Act rules are getting concrete. The F D I C board approved a final rule requiring one-to-one reserves and a two-day redemption window, and treating stablecoin reserves as corporate deposits for insurance purposes. In the same week, the Financial Times reported that a sanctioned Russian firm called A7 ran about ten billion dollars through U S D T. Treasury clients will want issuer-level views from us: reserve attestations, redemption times, and sanctions exposure for each stablecoin they hold.
+
+Now the theme sections, starting with custody and wallet infrastructure.
+
+The Ledger story is the one to act on. Ledger told users who sent Bitcoin from Taproot addresses using Bitcoin app versions below two point six point zero to move their funds the same day. It later pushed updates to seven more apps, including Kaspa and Qtum, and says the underlying flaw was patched in November. If any client flow or cold storage setup signs with Ledger devices, we should check firmware and app versions and look for any Taproot spends made on the old versions. Longer term, our signer inventory should track device app versions, so the next question like this takes an hour to answer instead of a week.
+
+Coinbase's January nineteenth target for quantum-resistant Bitcoin storage sets the bar that institutional clients will hold everyone else to. Our own plan needs dates, and it needs address hygiene: no reused addresses and no exposed public keys. It would also help to show clients exactly which of their balances sit in exposed addresses.
+
+That thirty billion dollar movement matters operationally too. Nearly a billion of it came from addresses that had been dormant for more than ten years. W B T C made two transfers totaling about three thousand one hundred thirty-two Bitcoin to its listed reserve addresses and says backing remains one to one. Sweeps at this scale push fees up and stretch settlement times. Our batch consolidation tooling needs fee caps, scheduling, and client approval policies that work across thousands of U T X Os at once.
+
+One stranger item. A Cobo co-founder said an A I agent moved thirty-seven million dollars in Kaspa out of vulnerable addresses. The project behind it, called Unlost, says it holds funds from ninety-eight Bitcoin and Kaspa addresses and asks the original owners to email and prove ownership. Whatever you think of that approach, automated agents are now sweeping funds from weak keys. Our monitoring should alert clients on any unexpected outflow from a watched address, dormant ones included, and that alert needs to reach a person quickly.
+
+Last in this section, CoinDesk reported a crypto C E O warning that Bitcoin's SHRINCS quantum plan could actually weaken wallet security. The feed did not carry the full argument, but the key management team should read it next to the SHRINCS design we will get to in the infrastructure section. Hash-based signatures can carry state that M P C and H S M setups handle badly, and we want to know that before we pick a migration path.
+
+Next, stablecoins and payments.
+
+We covered the F D I C rule already. The practical step is adding the two-day redemption standard to our issuer scorecards and tracking actual redemption times for each issuer. Corporate treasury clients will compare stablecoins on exactly those terms.
+
+On the A7 story, customers reportedly brought cash to a Moscow skyscraper and walked out with U S D T. The Defiant put the total at ten point four billion dollars. Expect bank partners and regulators to ask how we screen U S D T counterparties. We should confirm our screening vendor covers A7-linked addresses and that U S D T deposits get the same review as fiat.
+
+The Defiant revisited Citi's stablecoin checkout on Base. Citi lets institutional clients accept stablecoin payments that convert to regular currency before settlement. Banks are taking on the conversion step so stablecoin receipts look like ordinary cash. Our opening is the opposite case, clients who want to keep the stablecoin. That argues for making hold versus convert a policy setting on each account.
+
+Mesh, the U S crypto payments company, is buying a firm called Aurex to reach Brazil's Pix network, pending local approval. Pix is the ramp Latin American treasury clients care about, so Mesh goes on the list of possible ramp partners if Brazil is on our regional roadmap.
+
+And in yield, Tether plans to buy into Ethena, six months after Coinbase did. Ethena Pay also opened its Earn Plus vault to U S users. The yield comes from a roughly eleven times leveraged loop of U S D e on Aave version four, with deposit caps and no insurance. Clients will ask about yield on idle stablecoins. Anything we surface needs a clear risk label, and an eleven times leveraged loop is not treasury grade.
+
+On to treasury, R W A, and corporate adoption.
+
+The New York Stock Exchange picked Clear Street to clear its planned tokenized stock venue, called NYSE Digital A T S. Subject to approval, Clear Street would handle clearing, settlement and custody on its own permissioned ledger. Custody of tokenized equities is heading to prime brokers on private ledgers. If we want a role, it is probably as a connector to those ledgers, and we should scope what that integration would take.
+
+Cboe and Ondo signed a memorandum on a U S venue for tokenized stocks, plus tokenized Cboe-listed stocks and E T Fs for eligible investors abroad. No launch date. Ondo tokens live on public chains, which means we could custody them directly. It is worth checking our support for Ondo's token standards and transfer restrictions before the demand arrives.
+
+On corporate treasuries, Protos reported that Strategy bought eleven times more of its STRC preferred stock than Bitcoin last week, with more than twenty-four billion dollars in unrealized losses on its Bitcoin. TD Cowen cut its year-end twenty twenty-seven Bitcoin forecast to about one hundred four thousand dollars and lowered targets on five treasury stocks after the quantum selloff. And Japan's SBI is sitting on a paper loss of about one hundred ten million dollars on Evernorth, an X R P treasury company, down fifty-seven percent. The takeaway is that corporate buyers are slowing down and analysts are pricing quantum risk into this segment. Pipeline conversations will shift toward risk reporting and drawdown controls, and a credible post-quantum custody story becomes a sales point.
+
+Now regulation and policy.
+
+A Washington state judge ruled that Coinbase's staking service is not a security under Washington law, ending a three and a half year case. That is another state precedent for custodial staking, and legal can update our state-by-state staking matrix. It may reopen markets we left out.
+
+Senator Cynthia Lummis, who is retiring, introduced a final bill aimed at a quantum-driven Bitcoin fork. It would stop a single asset manager from deciding which coins E T F holders keep if the chain splits. She has very little time left to pass it. For us, fork handling is a custodian question too. We should draft our fork policy now: which chain we support, how clients choose, and how we credit both sides.
+
+In Europe, lawmakers and member states agreed on rules for a digital euro, with an E C B pilot expected in twenty twenty-seven. Separately, the E C B is reportedly looking at a design that can swap cryptographic algorithms easily, which it calls cryptoagility. Regulators are starting to expect that. If our signing layer treats the algorithm as configuration, we answer both the regulator and the quantum question.
+
+South Korea cleared the custodian K D A C to broker off-exchange trades between existing clients through a trading desk and bulletin board. Regulators said brokers must register even without a matching engine. Custodians adding O T C brokering is a pattern to watch for our own roadmap.
+
+And in France, twenty-six left-wing lawmakers proposed up to five years in prison, plus a three hundred seventy-five thousand euro fine, for any transaction involving a privacy coin or mixer. It is unlikely to pass as written, but it adds to the European pressure on privacy assets. Keep privacy coins off our E U asset list and keep mixer exposure in risk scoring.
+
+Last section, smart contracts and infrastructure.
+
+The Ethereum Foundation wants to pull its Hegotá upgrade forward to the first quarter of twenty twenty-seven, so users get quantum-resistant wallet technology early. Developers are also weighing a shortcut to quantum-safe validators in the same window. That lands in the same quarter as our E T H staking work, so engineering should run a spike on new signature types for both accounts and validators.
+
+Bitcoin developers published a post-quantum design that pairs hash-based SHRINCS signatures with a larger curve called P five twenty-one, and drops Bitcoin's current curve because, in the authors' words, confidence in it seems to be eroding. Many H S Ms already support P five twenty-one. SHRINCS is new. We should ask our H S M and M P C vendors which parts they could support and when.
+
+Solana pulled together a sixty-member group of exchanges, custodians, wallet makers and payments firms, including Coinbase, Mastercard and Stripe, with mainnet deadlines in twenty twenty-seven. Together with the eighty-three firm pledge, that means most of the names clients compare us with are going to publish post-quantum plans. We should check whether we signed, and if not, publish our own.
+
+The New York Times report on A I labs and elliptic curves deserves a follow-up. Sources say the attack is practical and needs no quantum computer, but it appears to affect only a weaker version of E C C. Security should confirm which curves and parameter sets we use across M P C, H S M and client S D Ks, so we can answer clients the day details come out.
+
+And one exploit. A hacker drained the Solana protocol Hylo in twelve seconds. The Block counted five point two million dollars, and CoinTelegraph later put the total at about nine point eight six million. Hylo is offering a ten percent bounty for the funds' return. For our De Fi allowlists, every approved protocol should have a fast kill switch in the policy engine, because twelve seconds is faster than any human review.
+
+A few numbers before we close. About thirty billion dollars of Bitcoin moved out of exposed addresses in a week. Bitcoin E T Fs took in five hundred seventy-one million dollars, ending a six-week outflow streak. The Fed raised rates by twenty-five basis points at its last meeting of the year. And miner hashprice sits sixty-three percent below its twenty twenty-two bear market low.
+
+Here is the watch list. On December seventeenth, Bittensor moves its block keys to post-quantum cryptography, and Crypto dot com delists W B T C at ten p m Eastern. January nineteenth is Coinbase's Bitcoin migration deadline, so expect client questions comparing timelines. January thirty-first, MetaMask ends validator and pooled staking, which may send users looking for a new staking provider. In the first quarter, watch whether Ethereum's Hegotá upgrade holds its faster timeline. And keep an eye on Zcash's N U eight mainnet launch, the Lummis fork bill, and any published details on that elliptic curve weakness.
+
+One note on coverage. Seven of our fifteen sources returned nothing this week, including Fireblocks, Anchorage, Circle and OpenZeppelin, so direct competitor and issuer announcements are thin in this edition.
+
+That's the briefing for this week. Thanks for listening, and talk to you next Monday.

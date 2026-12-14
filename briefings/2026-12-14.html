@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><title>Crypto Custody & Treasury Briefing — Week of 2026-12-14</title></head>
+<body style="margin:0;padding:0;background:#fafaf9;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;color:#1a1a1a;line-height:1.55;-webkit-font-smoothing:antialiased;">
+<div style="max-width:780px;margin:0 auto;padding:24px;">
+  <div style="background:linear-gradient(135deg,#0a2540 0%,#1a3a5c 100%);color:#fff;border-radius:14px;padding:28px 32px;margin-bottom:18px;">
+    <div style="font-size:11px;letter-spacing:0.12em;text-transform:uppercase;opacity:0.7;margin-bottom:8px;">Crypto Research · Weekly Briefing</div>
+    <h1 style="font-size:26px;font-weight:600;margin:0 0 6px;letter-spacing:-0.01em;">Crypto Custody & Treasury Weekly Briefing</h1>
+    <div style="font-size:13px;opacity:0.8;">Week of 2026-12-14 · covering Dec 7 to Dec 14</div>
+  </div>
+  <div style="background:#f0f9ff;border:1px solid #bae6fd;border-radius:10px;padding:14px 18px;margin-bottom:24px;font-size:14px;color:#0c4a6e;">
+    <div style="display:flex;align-items:center;gap:12px;">
+      <span style="font-size:22px;">🎧</span>
+      <div>
+        <strong>Audio version:</strong>
+        <a href="https://github.com/thekrisromero/crypto-news-feed/raw/main/podcasts/2026-12-14.m4a" style="color:#0284c7;text-decoration:underline;">Play / download M4A</a>
+        <span style="color:#0369a1;font-size:12px;margin-left:6px;">(ready ~2 min after this email)</span>
+      </div>
+    </div>
+  </div>
+  <div style="background:#fff;border:1px solid #e5e5e4;border-left:4px solid #0a2540;border-radius:10px;padding:20px 24px;margin-bottom:32px;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+    <div style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#57534e;margin:0 0 14px;font-weight:600;">Top 3 Takeaways</div>
+    <div style="display:flex;gap:14px;margin-bottom:14px;">
+      <div style="flex-shrink:0;width:26px;height:26px;background:#0a2540;color:#fff;border-radius:50%;text-align:center;line-height:26px;font-size:13px;font-weight:600;">1</div>
+      <div style="font-size:14px;"><strong style="color:#0a2540;">Quantum migration turned into an operations project this week.</strong> <em style="color:#57534e;">So what: Coinbase set January 19 to move all stored BTC into single-use wallets, holders moved about $30B out of exposed addresses in seven days, WBTC began shifting reserves, and 83 firms pledged to publish post-quantum roadmaps. Clients will ask for our plan and dates before the holidays end, so we need a published roadmap and a bulk address-rotation workflow.</em></div>
+    </div>
+    <div style="display:flex;gap:14px;margin-bottom:14px;">
+      <div style="flex-shrink:0;width:26px;height:26px;background:#0a2540;color:#fff;border-radius:50%;text-align:center;line-height:26px;font-size:13px;font-weight:600;">2</div>
+      <div style="font-size:14px;"><strong style="color:#0a2540;">The urgent key risk today is buggy signing code, not quantum hardware.</strong> <em style="color:#57534e;">So what: Ledger&#x27;s Taproot flaw reached eight apps, and the NYT reports AI labs found a non-quantum attack on a weaker form of elliptic curve cryptography. Ask every signing vendor (MPC library, HSM firmware, hardware wallets) for a written statement on Taproot and nonce handling this sprint.</em></div>
+    </div>
+    <div style="display:flex;gap:14px;margin-bottom:14px;">
+      <div style="flex-shrink:0;width:26px;height:26px;background:#0a2540;color:#fff;border-radius:50%;text-align:center;line-height:26px;font-size:13px;font-weight:600;">3</div>
+      <div style="font-size:14px;"><strong style="color:#0a2540;">GENIUS Act rules are now concrete at the FDIC.</strong> <em style="color:#57534e;">So what: The final rule sets 1:1 reserves and a two-day redemption window, while the A7 case shows $10B of sanctioned flows through USDT. Treasury clients will want issuer-level views: reserve attestations, redemption SLAs, and sanctions exposure per stablecoin.</em></div>
+    </div>
+  </div>
+  <div style="background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:20px 24px;margin-bottom:18px;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+    <h2 style="font-size:17px;font-weight:600;margin:0 0 4px;letter-spacing:-0.005em;">🔐 Custody &amp; Wallet Infrastructure</h2>
+    <div style="color:#78716c;font-size:13px;margin-bottom:16px;font-style:italic;">Direct competitor moves, MPC/HSM tech, qualified-custodian licensing, key-management.</div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Ledger confirms Taproot flaw in older Bitcoin app, then finds 7 more affected apps</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Ledger told users who sent BTC from Taproot addresses with Bitcoin app versions below 2.6.0 to move funds the same day. It later pushed updates to seven more apps, including Kaspa and Qtum, and says the flaw was patched in November.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711" style="color:#0284c7;text-decoration:none;">The Block</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> If any client or cold-storage flow signs with Ledger devices, check firmware and app versions and whether any Taproot spends happened on versions below 2.6.0. Add device app versions to our signer inventory so we can answer this kind of question in an hour next time.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Coinbase targets quantum-resistant storage for all stored Bitcoin by January 19</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Coinbase is moving customer funds into single-use wallets, with January 19 for Bitcoin and end of February for 85% of its assets.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january" style="color:#0284c7;text-decoration:none;">Decrypt</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> This sets the benchmark institutional clients will hold us to. We need our own dated plan for address hygiene (no reused addresses, no exposed public keys) and a way to show clients which of their balances sit in exposed addresses.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">$30B moved out of quantum-vulnerable Bitcoin addresses in a week; WBTC moves reserves</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Chainalysis data shows nearly $1B of the moved BTC came from addresses dormant for more than a decade. WBTC made two transfers of about 3,132 BTC to listed reserve addresses and says backing stays 1:1.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week" style="color:#0284c7;text-decoration:none;">CoinTelegraph</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Large sweep volumes mean fee spikes and longer settlement windows. Our batch-consolidation tooling needs fee caps, scheduling, and client approval policies that work for thousands of UTXOs at once.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Cobo co-founder says an AI agent moved $37M in Kaspa from vulnerable addresses</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>The Unlost project&#x27;s custody tally covers 98 Bitcoin and Kaspa addresses, and it asks original owners to email to verify ownership and reclaim funds.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://thedefiant.io/news/security/cobo-co-founder-says-ai-agent-moved-37m-in-kaspa" style="color:#0284c7;text-decoration:none;">The Defiant</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Automated agents are now sweeping funds from weak keys. Our monitoring should alert clients on any unexpected outflow from watched addresses, including dormant ones, and the alert should reach a human fast.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Crypto CEO warns Bitcoin&#x27;s SHRINCS quantum plan could weaken wallet security</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>A CoinDesk piece reports one crypto CEO&#x27;s concern that the SHRINCS proposal could reduce wallet security. The feed did not include further detail.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns" style="color:#0284c7;text-decoration:none;">CoinDesk</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Have the key-management team read this alongside the SHRINCS design below. Hash-based signature schemes can carry state that MPC and HSM setups handle badly, and we should know that before committing to a migration path.</div>
+    </div>
+  </div>
+  <div style="background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:20px 24px;margin-bottom:18px;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+    <h2 style="font-size:17px;font-weight:600;margin:0 0 4px;letter-spacing:-0.005em;">💵 Stablecoins &amp; Payments</h2>
+    <div style="color:#78716c;font-size:13px;margin-bottom:16px;font-style:italic;">Issuer rules, payment rails, and where corporate stablecoin flows are going.</div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">FDIC board approves final rule implementing the GENIUS Act</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>The rule requires 1:1 reserve backing, a two-day redemption window, and deposit insurance treatment for stablecoin reserves at the corporate level.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693" style="color:#0284c7;text-decoration:none;">The Block</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Add the two-day redemption standard to our issuer scorecards and track actual redemption times per issuer. Corporate treasury clients will compare stablecoins on exactly these terms.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">FT: sanctioned Russian firm A7 swapped Moscow cash for about $10B in USDT</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Customers reportedly brought cash to a Moscow skyscraper and received USDT. The Defiant puts the total at $10.4B.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059" style="color:#0284c7;text-decoration:none;">The Block</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Expect regulators and bank partners to ask how we screen USDT counterparties. Confirm our screening vendor covers A7-linked addresses and that USDT deposits get the same review as fiat.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Citi&#x27;s stablecoin checkout on Base, revisited</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Citi&#x27;s September feature lets institutional clients accept stablecoin payments that convert to traditional currency before settlement.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://thedefiant.io/converge/tradfi-and-fintech/pollak-revisits-citi-s-stablecoin-payments-on-base" style="color:#0284c7;text-decoration:none;">The Defiant</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Banks are absorbing the conversion step, which makes stablecoin receipts look like ordinary cash. Our edge is the opposite case: clients who want to hold the stablecoin, so make hold-versus-convert a per-account policy setting.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Mesh buys Aurex to reach Brazil&#x27;s Pix network</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>The US crypto payments company is seeking Brazilian approval for cross-border transfers and merchant payments.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network" style="color:#0284c7;text-decoration:none;">CoinTelegraph</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Pix is the on/off ramp LatAm treasury clients care about. Note Mesh as a possible ramp partner if Brazil is on the regional roadmap.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Tether plans an Ethena stake; Ethena Pay opens a leveraged Earn+ vault to US users</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Tether is following Coinbase into Ethena. Ethena Pay&#x27;s opt-in vault earns from an ~11x leveraged USDe loop on Aave v4, with deposit caps and no insurance.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.bankless.com/read/ethena-is-the-stablecoin-war-s-swing-state-newsletter" style="color:#0284c7;text-decoration:none;">Bankless</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Clients will ask about yield on idle stablecoins. Any yield product we surface needs a clear risk label; an 11x leveraged loop is not treasury-grade, and our UI should say so.</div>
+    </div>
+  </div>
+  <div style="background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:20px 24px;margin-bottom:18px;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+    <h2 style="font-size:17px;font-weight:600;margin:0 0 4px;letter-spacing:-0.005em;">🏦 Treasury, RWA &amp; Corporate Adoption</h2>
+    <div style="color:#78716c;font-size:13px;margin-bottom:16px;font-style:italic;">Tokenized assets, corporate balance sheets, and institutional venues.</div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">NYSE picks Clear Street to clear its tokenized stock venue</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Subject to approval, NYSE Digital ATS will run through NYSE affiliate Archipelago, with prime broker Clear Street handling clearing, settlement and custody on its own permissioned ledger.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.ledgerinsights.com/nyse-tokenized-clearing/" style="color:#0284c7;text-decoration:none;">Ledger Insights</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Custody of tokenized equities is going to prime brokers on private ledgers. If we want a role, it is likely as a connector to those ledgers, so scope what integrating with a permissioned ledger would take.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Cboe and Ondo sign MOU on a US venue for tokenized stocks</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>The memorandum also covers tokenizing Cboe-listed stocks and ETFs for eligible investors abroad. No launch date was given.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://thedefiant.io/converge/tradfi-and-fintech/cboe-and-ondo-explore-us-venue-for-tokenized-stocks" style="color:#0284c7;text-decoration:none;">The Defiant</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Ondo tokens on public chains are assets we could custody directly. Check our support for Ondo&#x27;s token standards and transfer restrictions before demand shows up.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Strategy bought 11 times more STRC than bitcoin last week</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>With over $24B in unrealized losses on its BTC holdings, Strategy is routing most recent purchases into its STRC preferred stock.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://protos.com/strategy-bought-11x-more-strc-than-bitcoin-last-week/" style="color:#0284c7;text-decoration:none;">Protos</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Treasury buyers are slowing down. Corporate pipeline conversations will shift from accumulation to risk reporting and drawdown controls, so the reporting features matter more this quarter.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">TD Cowen cuts 2027 BTC forecast to $104,000; SBI&#x27;s Evernorth stake down 57%</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>TD Cowen lowered five crypto treasury stock targets after the quantum selloff. SBI faces a paper loss of about $110.8M on Nasdaq-listed XRP treasury firm Evernorth.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733" style="color:#0284c7;text-decoration:none;">The Block</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Analysts are now pricing quantum risk into treasury companies. A credible post-quantum custody story is becoming a sales point for this segment.</div>
+    </div>
+  </div>
+  <div style="background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:20px 24px;margin-bottom:18px;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+    <h2 style="font-size:17px;font-weight:600;margin:0 0 4px;letter-spacing:-0.005em;">⚖️ Regulation &amp; Policy</h2>
+    <div style="color:#78716c;font-size:13px;margin-bottom:16px;font-style:italic;">Rules that change what we can offer and to whom.</div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Washington judge rules Coinbase staking is not a security</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>The ruling ends a 3.5-year case and finds the staking service is not an offer of a security under Washington law.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684" style="color:#0284c7;text-decoration:none;">The Block</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> One more state-level precedent for custodial staking. Legal can update the state-by-state staking matrix, which may reopen markets we excluded.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Lummis bill would stop a single asset manager from picking coins in a quantum fork</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>The retiring senator&#x27;s last crypto bill targets how ETF holders are treated if a quantum-driven fork splits Bitcoin. Little time is left to pass it.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat" style="color:#0284c7;text-decoration:none;">Decrypt</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Fork handling is a custodian question too. Draft our fork policy now (which chain we support, how clients choose, how we credit both) instead of during the event.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">EU agrees digital euro rules; ECB weighs &#x27;cryptoagility&#x27; design</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Lawmakers and member states agreed on CBDC rules, with an ECB pilot expected in 2027. The ECB is looking at an architecture that can swap cryptographic algorithms easily.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs" style="color:#0284c7;text-decoration:none;">Decrypt</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Crypto agility is becoming a regulator expectation. Our signing layer should treat the algorithm as configuration, which also answers the quantum question.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">South Korea clears custodian KDAC to broker off-exchange trades</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>KDAC can match existing clients through a trading desk and bulletin board. Regulators say brokers must register even without an exchange-style matching engine.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://thedefiant.io/converge/regulation/south-korea-clears-kdac-to-broker-off-exchange-crypto-trades" style="color:#0284c7;text-decoration:none;">The Defiant</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Custodians adding OTC brokering is a pattern worth watching for our own roadmap. Note the registration point if we ever add client-to-client matching.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">French bill would jail privacy-coin users for up to five years</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Twenty-six left-wing lawmakers propose prison plus a €375,000 fine for any transaction with a privacy coin or mixer.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.bankless.com/read/news/french-bill-would-jail-privacy-coin-users-for-up-to-five-years" style="color:#0284c7;text-decoration:none;">Bankless</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Unlikely to pass as written, but it adds to EU pressure on privacy assets. Keep privacy coins off the EU asset list and keep mixer exposure in risk scoring.</div>
+    </div>
+  </div>
+  <div style="background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:20px 24px;margin-bottom:18px;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+    <h2 style="font-size:17px;font-weight:600;margin:0 0 4px;letter-spacing:-0.005em;">⚙️ Smart Contracts &amp; Infrastructure</h2>
+    <div style="color:#78716c;font-size:13px;margin-bottom:16px;font-style:italic;">Protocol upgrades and security events that change what our platform must support.</div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Ethereum Foundation pushes Hegotá upgrade to Q1 2027 for quantum-resistant wallets</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>The EF wants users to get quantum-resistant wallet technology early in 2027 while consensus work continues. Devs are also weighing a Q1 shortcut to quantum-safe validators.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade" style="color:#0284c7;text-decoration:none;">Decrypt</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> A Q1 Ethereum account change would land in the same quarter as our ETH staking roadmap. Ask engineering for a spike on new signature types for accounts and validators.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Bitcoin developers publish post-quantum design built on SHRINCS and P-521</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>The design pairs hash-based SHRINCS signatures with the larger P-521 curve and drops Bitcoin&#x27;s current curve, as confidence in it &#x27;seems to be eroding.&#x27;</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.bankless.com/read/news/bitcoin-developers-unveil-post-quantum-upgrade-design-built-on-shrincs" style="color:#0284c7;text-decoration:none;">Bankless</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> P-521 is something many HSMs already support, while SHRINCS is new. Ask our HSM and MPC vendors which parts they could support and on what timeline.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Solana forms 60-member quantum group; 83 firms pledge post-quantum roadmaps</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Coinbase, Mastercard and Stripe join Solana&#x27;s effort, with mainnet deadlines in 2027. A Blockchain Association letter signed by 83 firms commits each to publishing a plan.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps" style="color:#0284c7;text-decoration:none;">Decrypt</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Check whether we signed. If not, publishing a roadmap puts us in the same group as the custodians clients compare us with.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">NYT: AI labs found a non-quantum weakness in elliptic curve cryptography</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>Sources say the attack is practical and needs no quantum computer, but appears to affect only &#x27;a weaker version of E.C.C.&#x27;</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.bankless.com/read/news/report-ai-labs-found-a-non-quantum-weakness-in-elliptic-curve-cryptography" style="color:#0284c7;text-decoration:none;">Bankless</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> Get security to confirm which curves and parameter sets we use across MPC, HSM and client SDKs, and be ready to answer clients once details are published.</div>
+    </div>
+    <div style="padding:12px 0;border-top:1px solid #f5f5f4;">
+      <h3 style="font-size:15px;font-weight:600;margin:0 0 6px;color:#1c1917;">Hacker drains Hylo on Solana in 12 seconds; protocol offers 10% bounty</h3>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">What:</span>The Block counted $5.2M taken in 12 seconds; CoinTelegraph later put the exploit at $9.86M. Hylo is offering the attacker a 10% bounty to return funds.</div>
+      <div style="font-size:13.5px;color:#44403c;margin:4px 0;"><span style="color:#78716c;font-weight:500;margin-right:6px;">Source:</span><a href="https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033" style="color:#0284c7;text-decoration:none;">The Block</a></div>
+      <div style="background:#f0f9ff;border-left:3px solid #0284c7;padding:8px 12px;border-radius:4px;font-size:13px;color:#0c4a6e;margin-top:8px;"><span style="color:#0369a1;font-weight:600;">So what:</span> A reminder for DeFi allowlists: protocol approvals in our policy engine should include a fast kill switch per protocol, since 12 seconds is faster than any human review.</div>
+    </div>
+  </div>
+  <div style="background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:20px 24px;margin-bottom:18px;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+    <h2 style="font-size:17px;font-weight:600;margin:0 0 12px;">📊 By the numbers</h2>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">~$30B</strong> BTC moved out of quantum-vulnerable addresses in one week (Chainalysis via CoinTelegraph)</div>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">Jan 19</strong> Coinbase deadline for quantum-resistant storage of all stored BTC</div>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">83</strong> crypto firms pledging to publish post-quantum roadmaps</div>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">$571M</strong> weekly inflow into Bitcoin ETFs, ending a six-week outflow streak</div>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">+25 bps</strong> Fed rate hike at its last 2026 meeting</div>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">63%</strong> how far hashprice sits below 2022 bear-market lows</div>
+  </div>
+  <div style="background:#fff;border:1px solid #e7e5e4;border-radius:10px;padding:20px 24px;margin-bottom:18px;box-shadow:0 1px 2px rgba(0,0,0,0.03);">
+    <h2 style="font-size:17px;font-weight:600;margin:0 0 12px;">👀 Watch list</h2>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">Dec 17</strong> Bittensor moves block keys to post-quantum; Crypto.com delists WBTC at 10 p.m. ET.</div>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">Jan 19</strong> Coinbase&#x27;s Bitcoin migration deadline. Expect client questions comparing our timeline.</div>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">Jan 31</strong> MetaMask ends validator and pooled staking. Watch for users looking for a new staking home.</div>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">Q1 2027</strong> Ethereum Hegotá upgrade with quantum-resistant wallets, if the EF&#x27;s accelerated timeline holds.</div>
+    <div style="padding:6px 0;border-top:1px solid #f5f5f4;font-size:13.5px;"><strong style="color:#0a2540;display:inline-block;min-width:80px;">Ongoing</strong> Zcash NU8 mainnet, Lummis&#x27;s quantum fork bill, and details of the reported ECC weakness.</div>
+  </div>
+  <div style="font-size:12px;color:#78716c;margin-top:8px;">Feed note: 156 items from 15 sources. Fireblocks, Anchorage, Circle, Coin Center, OpenZeppelin, Rekt and Blockworks returned no items this week, so direct competitor and issuer announcements are thin.</div>
+  <footer style="text-align:center;margin-top:36px;font-size:12px;color:#a8a29e;">Generated by the Crypto Research weekly automation.</footer>
+</div></body></html>
