@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T13:58:01.104894+00:00",
+  "generated_at": "2026-12-19T19:39:27.664545+00:00",
   "lookback_days": 8,
-  "total_items": 148,
+  "total_items": 123,
   "feed_status": [
     {
       "name": "CoinDesk",
@@ -66,7 +66,7 @@
     {
       "name": "Bankless",
       "url": "https://www.bankless.com/rss",
-      "kept": 25
+      "kept": 0
     },
     {
       "name": "OpenZeppelin Blog",
@@ -80,6 +80,20 @@
     }
   ],
   "items": [
+    {
+      "source": "The Block",
+      "tier": 1,
+      "topics": [
+        "institutional",
+        "policy",
+        "research"
+      ],
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "summary": "Gala appears to have tried to stop the attack by pausing its Ethereum bridge, only for the attacker to switch it back on and drain it.",
+      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "published": "2026-12-19T18:32:21+00:00",
+      "relevance_score": 3
+    },
     {
       "source": "CoinTelegraph",
       "tier": 1,
@@ -194,19 +208,6 @@
       "summary": "The Initia L1 has suffered almost $7M of total losses in the past three months, due to two MoveVM exploits and an infrastructure breach. The post Initia hacked for third time in three months, losses approach $7M appeared first on Protos .",
       "link": "https://protos.com/initia-hacked-for-third-time-in-three-months-losses-approach-7m/",
       "published": "2026-12-16T17:00:08+00:00",
-      "relevance_score": 2
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "RedStone Brings Post-Quantum Signatures to BUIDL’s NAV Feed on Ethereum Testnet",
-      "summary": "The oracle now signs NAV data for BlackRock’s BUIDL and other Securitize funds with ML-DSA, but mainnet waits on Ethereum support that isn’t scheduled yet.",
-      "link": "https://www.bankless.com/read/news/redstone-brings-post-quantum-signatures-to-buidls-nav-feed-on-ethereum-testnet",
-      "published": "2026-12-15T18:37:04+00:00",
       "relevance_score": 2
     },
     {
@@ -378,19 +379,6 @@
       "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
       "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
       "published": "2026-12-18T17:52:03+00:00",
-      "relevance_score": 1
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Bitcoin Developers Rewrite Quantum Upgrade as Waystone",
-      "summary": "The revised plan, posted Thursday, drops the disputed Tripwire rule but still bars securing coins with Bitcoin's current signature scheme alone.",
-      "link": "https://www.bankless.com/read/news/bitcoin-developers-rewrite-quantum-upgrade-as-waystone",
-      "published": "2026-12-18T17:42:55+00:00",
       "relevance_score": 1
     },
     {
@@ -668,43 +656,29 @@
       "relevance_score": 1
     },
     {
-      "source": "Bankless",
-      "tier": 6,
+      "source": "The Defiant",
+      "tier": 1,
       "topics": [
-        "smart-contracts",
-        "defi"
+        "defi",
+        "smart-contracts"
       ],
-      "title": "Vitalik Proposes 160-Bit Security as Ethereum’s Long-Term Target",
-      "summary": "He argues 128 bits may not hold up against AI-driven cryptanalysis and that Ethereum’s new post-quantum signatures already commit it to a higher bar.",
-      "link": "https://www.bankless.com/read/news/vitalik-proposes-160-bit-security-as-ethereums-long-term-target",
-      "published": "2026-12-15T18:28:42+00:00",
-      "relevance_score": 1
+      "title": "TeraWulf Offers $100M in Kentucky Power Bill Credits",
+      "summary": "The proposed deal would double the power reserved for TeraWulf’s Muskie AI campus and fund winter credits for Kentucky Power households over 10 years.",
+      "link": "https://thedefiant.io/frontier/infrastructure/terawulf-offers-100m-in-kentucky-power-bill-credits",
+      "published": "2026-12-19T16:13:36+00:00",
+      "relevance_score": 0
     },
     {
-      "source": "Bankless",
-      "tier": 6,
+      "source": "Decrypt",
+      "tier": 1,
       "topics": [
-        "smart-contracts",
-        "defi"
+        "general"
       ],
-      "title": "Velocity Winds Down Solana Perps Exchange, Once Known as Drift",
-      "summary": "The app closes Dec. 31, and the up-to-nearly-$150M partner recovery package announced after Drift's April exploit ends without being deployed.",
-      "link": "https://www.bankless.com/read/news/velocity-winds-down-solana-perps-exchange-once-known-as-drift",
-      "published": "2026-12-14T15:17:45+00:00",
-      "relevance_score": 1
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Abstract Gives Users Until Noon ET Tuesday to Bridge Funds Off",
-      "summary": "About $5.75M was still tied to the Pudgy Penguins team's Ethereum layer-2 native bridge Monday morning, and funds not moved out by the shutdown will be inaccessible.",
-      "link": "https://www.bankless.com/read/news/abstract-gives-users-until-noon-et-tuesday-to-bridge-funds-off",
-      "published": "2026-12-14T15:16:22+00:00",
-      "relevance_score": 1
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+      "link": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "published": "2026-12-19T15:01:03+00:00",
+      "relevance_score": 0
     },
     {
       "source": "CoinDesk",
@@ -713,7 +687,20 @@
         "general",
         "policy"
       ],
-      "title": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "summary": "",
+      "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "published": "2026-12-19T15:00:00+00:00",
+      "relevance_score": 0
+    },
+    {
+      "source": "CoinDesk",
+      "tier": 1,
+      "topics": [
+        "general",
+        "policy"
+      ],
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
       "summary": "",
       "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
       "published": "2026-12-19T12:39:00+00:00",
@@ -1033,32 +1020,6 @@
       "relevance_score": 0
     },
     {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "🏴 FREE: Panoptic's Perpetual Covered Calls",
-      "summary": "Turn idle Uniswap tokens into streaming covered-call income.",
-      "link": "https://www.bankless.com/read/free-panoptics-perpetual-covered-calls",
-      "published": "2026-12-18T20:46:00+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "🏴 PAID: Panoptic's Perpetual Covered Calls",
-      "summary": "Turn idle Uniswap tokens into streaming covered-call income.",
-      "link": "https://www.bankless.com/read/paid-panoptics-perpetual-covered-calls",
-      "published": "2026-12-18T20:46:00+00:00",
-      "relevance_score": 0
-    },
-    {
       "source": "The Defiant",
       "tier": 1,
       "topics": [
@@ -1072,19 +1033,6 @@
       "relevance_score": 0
     },
     {
-      "source": "The Defiant",
-      "tier": 1,
-      "topics": [
-        "defi",
-        "smart-contracts"
-      ],
-      "title": "LayerZero Plans Fee Switch Vote on Zero Without Quorum",
-      "summary": "Governance is set to move after a March 31 upgrade. All four previous votes fell short of the required turnout.",
-      "link": "https://thedefiant.io/news/defi/layerzero-plans-fee-switch-vote-on-zero-without-quorum",
-      "published": "2026-12-18T20:39:07+00:00",
-      "relevance_score": 0
-    },
-    {
       "source": "Ledger Insights",
       "tier": 1,
       "topics": [
@@ -1092,7 +1040,7 @@
         "institutional"
       ],
       "title": "Canton’s post quantum upgrade covers signatures. Encryption waits until 2027",
-      "summary": "The Canton Network switches on support for post quantum signatures on Saturday, one of the first distributed ledgers holding institutional assets to put a quantum resistant signature into production. Participants can opt to sign transactions with the post quantum keys. The move is designed to withstand quantum computers and the attacks on elliptic curve math [&#8230;] The post Canton&#8217;s post quantum upgrade covers signatures. Encryption waits until 2027 appeared first on Ledger Insights - blockchain for enterprise .",
+      "summary": "The Canton Network switches on support for post quantum signatures on Saturday, one of the first distributed ledgers holding institutional assets to put a quantum resistant signature into production. Participants can opt to sign transactions with the post quantum keys, and existing nodes can move their own keys to the scheme when they&#8217;re ready. The [&#8230;] The post Canton&#8217;s post quantum upgrade covers signatures. Encryption waits until 2027 appeared first on Ledger Insights - blockchain for enterprise .",
       "link": "https://www.ledgerinsights.com/cantons-post-quantum-upgrade-covers-signatures-encryption-waits-until-2027/",
       "published": "2026-12-18T20:06:42+00:00",
       "relevance_score": 0
@@ -1149,32 +1097,6 @@
       "relevance_score": 0
     },
     {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "How to Earn Premium on Tokens You Already Hold With Panoptic",
-      "summary": "Panoptic’s perpetual covered calls turn a Uniswap price range into a way to get paid while you wait.",
-      "link": "https://www.bankless.com/read/how-to-earn-premium-on-tokens-you-already-hold",
-      "published": "2026-12-18T18:22:15+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Venice Buys Lithos Computer and Names Chad Fowler CTO",
-      "summary": "The private AI company says it has passed $200M in annualized revenue and is rebuilding how it ships products with help from the team behind Fabro.",
-      "link": "https://www.bankless.com/read/news/venice-buys-lithos-computer-and-names-chad-fowler-cto",
-      "published": "2026-12-18T17:47:48+00:00",
-      "relevance_score": 0
-    },
-    {
       "source": "CoinTelegraph",
       "tier": 1,
       "topics": [
@@ -1185,19 +1107,6 @@
       "summary": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
       "link": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "published": "2026-12-18T17:40:44+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Eigen Labs Pivots to AI and Proposes Ending EIGEN Inflation",
-      "summary": "Eigen Labs is targeting Feb. 1 to cut EIGEN issuance from about 6.6% a year to zero and plans to burn nearly 60 million tokens held by its incentives committee.",
-      "link": "https://www.bankless.com/read/news/eigen-labs-pivots-to-ai-and-proposes-ending-eigen-inflation",
-      "published": "2026-12-18T17:38:51+00:00",
       "relevance_score": 0
     },
     {
@@ -1487,32 +1396,6 @@
       "relevance_score": 0
     },
     {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "🏴 MEGA's Gray vs. AntSeed",
-      "summary": "MEGA’s inference market launched with real privacy tools and cheap Claude. Now it needs sellers.",
-      "link": "https://www.bankless.com/read/how-megaeth-s-inference-market-stacks-up-newsletter",
-      "published": "2026-12-17T21:25:37+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "How MegaETH’s Inference Market Stacks Up",
-      "summary": "MEGA’s inference market launched with real privacy tools and cheap Claude. Now it needs sellers.",
-      "link": "https://www.bankless.com/read/how-megaeth-s-inference-market-stacks-up",
-      "published": "2026-12-17T21:10:34+00:00",
-      "relevance_score": 0
-    },
-    {
       "source": "The Block",
       "tier": 1,
       "topics": [
@@ -1550,19 +1433,6 @@
       "summary": "Nvidia rallied despite negative news of US Senate Banking demands for fresh board testimonies regarding Chinese export control compliance. The post Senate Banking seeks testimony from Nvidia chairman, attorney, directors appeared first on Protos .",
       "link": "https://protos.com/senate-banking-seeks-testimony-from-nvidia-chairman-attorney-directors/",
       "published": "2026-12-17T19:04:44+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "S&P Ranks Ethereum the Lowest-Risk Chain for Onchain Vaults",
-      "summary": "Solana and Arbitrum scored a 2 and Base a 3 in a new report that feeds into S&amp;P’s risk grades for onchain lending vaults.",
-      "link": "https://www.bankless.com/read/news/sp-ranks-ethereum-the-lowest-risk-chain-for-onchain-vaults",
-      "published": "2026-12-17T18:29:09+00:00",
       "relevance_score": 0
     },
     {
@@ -1643,20 +1513,6 @@
       "relevance_score": 0
     },
     {
-      "source": "The Block",
-      "tier": 1,
-      "topics": [
-        "institutional",
-        "policy",
-        "research"
-      ],
-      "title": "Eigen Labs proposes ending token inflation and scaling back crypto operations to focus on AI",
-      "summary": "Eigen Labs is targeting Feb. 1 to end EIGEN token inflation and plans to burn nearly 60 million tokens, chief growth officer JT Rose told The Block.",
-      "link": "https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974",
-      "published": "2026-12-17T16:55:02+00:00",
-      "relevance_score": 0
-    },
-    {
       "source": "Decrypt",
       "tier": 1,
       "topics": [
@@ -1720,45 +1576,6 @@
       "relevance_score": 0
     },
     {
-      "source": "CoinDesk",
-      "tier": 1,
-      "topics": [
-        "general",
-        "policy"
-      ],
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "summary": "",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
-      "published": "2026-12-17T13:00:00+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Zcash Ships Its First Quantum Defenses on Mainnet With NU8",
-      "summary": "Holders can now move transparent ZEC to post-quantum Bonsai addresses, though early migration is a trickle and some iOS wallets lag behind.",
-      "link": "https://www.bankless.com/read/news/zcash-ships-its-first-quantum-defenses-on-mainnet-with-nu8",
-      "published": "2026-12-17T09:17:27+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Tacit Opens Its Starfish Privacy Pool on Ethereum",
-      "summary": "The V2 privacy chain pays depositors from usage fees, not lending, and starts with capped deposits and some quantum caveats.",
-      "link": "https://www.bankless.com/read/news/tacit-opens-its-starfish-privacy-pool-on-ethereum",
-      "published": "2026-12-17T09:07:51+00:00",
-      "relevance_score": 0
-    },
-    {
       "source": "Decrypt",
       "tier": 1,
       "topics": [
@@ -1783,19 +1600,6 @@
       "relevance_score": 0
     },
     {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Agents Could Revive NFTs",
-      "summary": "Prices are grim and dead marketplaces are getting drained, but agent NFTs hint at what a next chapter could look like.",
-      "link": "https://www.bankless.com/read/agents-could-revive-nfts",
-      "published": "2026-12-16T20:16:45+00:00",
-      "relevance_score": 0
-    },
-    {
       "source": "Protos",
       "tier": 1,
       "topics": [
@@ -1806,19 +1610,6 @@
       "summary": "Bitcoin’s overnight sell-off left Strategy Inc. nursing paper losses larger than its entire market capitalization. The post Saylor says ‘sky is not falling’ as Strategy BTC loss tops market cap appeared first on Protos .",
       "link": "https://protos.com/saylor-says-sky-is-not-falling-as-strategy-btc-loss-tops-market-cap/",
       "published": "2026-12-16T20:03:38+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Strategy Admits It Overissued STRC",
-      "summary": "Strategy sold 75.3 million STRC shares for $7.5B in the first half of 2026, and its investor relations chief now says it issued too much.",
-      "link": "https://www.bankless.com/read/news/strategy-admits-it-overissued-strc",
-      "published": "2026-12-16T20:01:19+00:00",
       "relevance_score": 0
     },
     {
@@ -1858,18 +1649,6 @@
       "relevance_score": 0
     },
     {
-      "source": "Decrypt",
-      "tier": 1,
-      "topics": [
-        "general"
-      ],
-      "title": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-      "summary": "Bitcoin is back near its December lows as ETF withdrawals mount and traders brace for rate hikes. A break below support could put $40,000 within reach before the year ends.",
-      "link": "https://decrypt.co/385229/bitcoin-price-sliding-extreme-fear-crypto-market",
-      "published": "2026-12-16T16:18:09+00:00",
-      "relevance_score": 0
-    },
-    {
       "source": "Protos",
       "tier": 1,
       "topics": [
@@ -1883,97 +1662,6 @@
       "relevance_score": 0
     },
     {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "MEGA Launches Gray, Its AI Inference Market",
-      "summary": "Gray went live Wednesday with 30 models from four anonymous providers, and MEGA co-founder Yilong Li called it \"just step one on the Gray roadmap.\"",
-      "link": "https://www.bankless.com/read/news/mega-launches-gray-its-ai-inference-market",
-      "published": "2026-12-16T15:42:46+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "HYPE Passes BNB by Fully Diluted Value as It Hits Records Against BTC, ETH and SOL",
-      "summary": "HYPE's fully diluted value is about $58.8B, ahead of BNB's $55.3B, while HIP-3 markets hold a record share of Hyperliquid open interest.",
-      "link": "https://www.bankless.com/read/news/hype-passes-bnb-by-fully-diluted-value-as-it-hits-records-against-btc-eth-and-sol",
-      "published": "2026-12-16T15:39:40+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "🏴 AntSeed's AI Bazaar",
-      "summary": "Congress wants ID checks on open AI. AntSeed is building a market with no one at the door.",
-      "link": "https://www.bankless.com/read/antseed-wants-to-be-the-open-network-for-intelligence-newsletter",
-      "published": "2026-12-15T21:53:26+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "AntSeed Wants to Be the Open Network for Intelligence",
-      "summary": "Congress wants ID checks on open AI. AntSeed is building a market with no one at the door.",
-      "link": "https://www.bankless.com/read/antseed-wants-to-be-the-open-network-for-intelligence",
-      "published": "2026-12-15T21:36:54+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Coinbase Rolls Out Dozens of Stock Perps for US Traders",
-      "summary": "The 24/5 contracts come with roughly 5x leverage, an Anthropic perp is due Thursday, and 2036-dated versions sit in Coinbase’s filings.",
-      "link": "https://www.bankless.com/read/news/coinbase-rolls-out-dozens-of-stock-perps-for-us-traders",
-      "published": "2026-12-15T19:04:44+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Uniswap Passes v4 Fee Overhaul for Hooked Pools and Five More Chains",
-      "summary": "Proposals 103 to 105 add hook rulesets, raise fees on older aggregator hook pools, switch on v4 fees across five more chains, and unstick X Layer burns.",
-      "link": "https://www.bankless.com/read/news/uniswap-passes-v4-fee-overhaul-for-hooked-pools-and-five-more-chains",
-      "published": "2026-12-15T18:32:01+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "DIY Hardware Wallets Are Having a Moment",
-      "summary": "Wedgie and Ambire Ice let you skip the shipping lists and build your own hardware wallet signer.",
-      "link": "https://www.bankless.com/read/diy-hardware-wallets-are-having-a-moment",
-      "published": "2026-12-14T21:55:08+00:00",
-      "relevance_score": 0
-    },
-    {
       "source": "Coin Center",
       "tier": 5,
       "topics": [
@@ -1984,19 +1672,6 @@
       "summary": "Coin Center urges the CFTC to clarify that publishing noncustodial software does not make developers intermediaries, to tie financing offers to specific purchases, and to assess delivery by whether buyers gain meaningful possession or control of their assets. The post Comment to the CFTC on the Regulation of Crypto Asset Transactions and Crypto Asset Markets appeared first on Coin Center .",
       "link": "https://coincenter.org/comment-to-the-cftc-on-the-regulation-of-crypto-asset-transactions-and-crypto-asset-markets/",
       "published": "2026-12-14T20:29:09+00:00",
-      "relevance_score": 0
-    },
-    {
-      "source": "Bankless",
-      "tier": 6,
-      "topics": [
-        "smart-contracts",
-        "defi"
-      ],
-      "title": "Trezor Says Shipping-Partner Breach Exposed 114,133 More Customers",
-      "summary": "The leak at delivery partner Skladon exposed names, phone numbers and addresses, but Trezor says no wallet backups were involved.",
-      "link": "https://www.bankless.com/read/news/trezor-says-shipping-partner-breach-exposed-114-133-more-customers",
-      "published": "2026-12-14T15:15:22+00:00",
       "relevance_score": 0
     }
   ]
