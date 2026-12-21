@@ -1,0 +1,73 @@
+Welcome to your weekly Crypto Custody and Treasury briefing for the week of December twenty first, twenty twenty six. This one covers December fourteenth through the twenty first. It's the last full week before the holidays, and it was not a quiet one.
+
+If you only remember one thing from this episode, make it this: post quantum cryptography stopped being a research topic and turned into a roadmap item across nearly every major chain in the space of about five days. Bridges kept getting drained. And banks quietly started running real money through stablecoin rails. Let's go through it.
+
+Top three takeaways.
+
+Number one. Post quantum went from research topic to shipping roadmap in one week. Bitcoin developers revised their main proposal, now called Waystone, and a competing proposal called Hashstone has split the developer community. Ethereum developers cut twenty proposals from the upcoming Hegota fork to make room for post quantum migration. Base formed a thirty three member quantum security group and is targeting quantum resistant accounts in the first quarter of twenty twenty seven. Canton, where a lot of institutional assets live, actually switched on post quantum signatures. And Microsoft pulled its own hybrid cryptography target forward to the end of twenty twenty seven. So what for us: we need a post quantum plan with dates attached. Which signature schemes will our H S M and M P C vendors support, and how do we migrate client keys without forcing everyone onto new addresses?
+
+Number two. Bridges and North Korea set the threat model for twenty twenty seven. Four bridge or chain exploits took roughly eighteen million dollars this week. In one of them, the team paused their bridge and the attacker simply switched it back on. Chainalysis now puts total twenty twenty six crypto thefts above ten billion dollars, more than double last year, with about eighty six percent tied to North Korea. So what: freeze speed is now the difference between recoverable and lost funds. Bridge exposure limits, faster freeze escalation, and hiring hygiene for DevOps staff all belong on the Q one roadmap.
+
+Number three. Banks are wiring stablecoins into real fund and payment flows. U S Bank ran a live U S D C fund subscription. U B S launched a stablecoin reserve fund. Zelle demoed a Solana based stablecoin for cross border payments. And the S E C cleared a bridge between traditional shares and tokenized shares for Bullish and Equiniti. So what: treasury clients will expect a flow where U S D C goes in and fund units come out, and they'll want custody for tokenized shares. Those are integration and scope questions for us now, not next year.
+
+Now let's walk through each theme.
+
+Starting with custody and wallet infrastructure.
+
+First, Ledger. Galaxy published an estimate of about one thousand two hundred eleven bitcoin tied to a Ledger issue affecting Taproot signing. Galaxy's screen couldn't identify which specific wallets signed, and Ledger is telling affected Taproot users to update the Bitcoin app before moving funds. For us, the question is simple. Do any client cold storage or co signer flows use Ledger devices on Taproot paths? If so, gate withdrawals from those until firmware is confirmed, and add device firmware version to the signer inventory if it isn't there already.
+
+Second, vendor breaches. Ledger had customer data exposed again, this time through its product reviews vendor, Yotpo. That may reveal which hardware wallet a customer bought and when, which is perfect material for anyone impersonating Ledger support. Separately, Coinbase stopped working with identity verification provider Au ten tix after a security incident exposed customer data. Coinbase says no social security numbers were accessed. The lesson here is that vendor data is phishing feedstock. We should audit what client data our K Y C and support vendors hold, and make sure our out of band checks for withdrawal address changes assume the attacker already knows the client's personal details.
+
+Third, the F B I said North Korea's TraderTraitor group posed as a fake crypto firm called CITA Lab. They ran fake job listings and sent engineers malicious code review tests that planted malware. Our infrastructure and signing engineers fit that target profile exactly. It's worth a short brief from security on take home tests and side gig interviews, and a check that no engineer laptop can reach production signing without hardware backed approval.
+
+Fourth, Chainalysis on North Korea. They now move stolen stablecoins in minutes using bridges, mixers and automation. The good news is that faster freezes by issuers and exchanges locked up a record share of October's Binance theft. Time to freeze is effectively a product metric now. We should have contacts and A P I paths with Circle, Tether and the major exchanges pre wired, so incident response can request a freeze in minutes. And that capability is worth showing in R F Ps.
+
+Next theme, stablecoins and payments.
+
+U S Bank completed its first live stablecoin fund subscription. It converted one institutional investor's U S D C into dollars and ran the purchase through Victory Park Capital's existing subscription process. This is exactly the flow our treasury clients will ask about. We should scope a subscribe with stablecoins workflow that hands off to fund administrators, with the conversion and audit trail recorded in our ledger.
+
+U B S joined the race to manage stablecoin reserves with a new fund, and said it plans tokenized shares in twenty twenty seven. Reserve products from global banks give issuer clients more choice and give us more tokenized money market products to support. U B S goes on the tokenized fund custody target list.
+
+Zelle demoed Solana for its cross border stablecoin and showed how payment amounts could stay private. No launch date yet. A U S bank payment network on Solana makes Solana custody depth more important, things like token extensions and confidential transfers. We should confirm our Solana support handles confidential transfer balances before bank clients ask.
+
+In Japan, the ruling parties proposed easing tax reporting rules that have kept trust based yen stablecoins from moving freely between external wallets. If that passes, yen stablecoins become transferable into institutional wallets like ours. Flag it for A P A C planning.
+
+And on issuer risk. Tether said it can put more capital behind U S D T after its bitcoin and gold positions drew fresh scrutiny. Meanwhile Justin Sun and Steve Witkoff traded public accusations over World Liberty's U S D one stablecoin, whose supply has dropped about fifty one percent in two months. Clients holding treasury in stablecoins need to see issuer risk. A per issuer exposure view, with links to reserve attestations and concentration alerts, would answer that question before the C F O asks it.
+
+Next, treasury, R W A and corporate adoption.
+
+The big one: S E C staff gave no action relief to Equiniti, one of the large stock transfer agents, and Bullish, so traditional shares can convert into tokens and back. The bridge is expected to open in early twenty twenty seven. It was the second tokenized securities relief of the week, after WisdomTree. When a transfer agent starts issuing tokenized equity, corporate clients may want to hold their own tokenized shares. That's a custody and record keeping scope question we should start on.
+
+Also, Kraken's parent company is extending its xStocks tokenization push into private companies, issuing tokens backed by special purpose vehicles that give investors exposure before an I P O. The first three offerings arrive in January. These tokens come with transfer restrictions, so our asset onboarding needs to carry allowlists and lockups as metadata.
+
+Moving to regulation and policy.
+
+The Senate confirmed four new commissioners for the S E C and the C F T C. Once seated, the S E C will have four members and the C F T C three, still with vacancies at both. Fuller commissions make it more likely that staff memos turn into actual rules. We should expect formal custody rule activity in twenty twenty seven and keep our qualified custodian positioning ready for comment periods.
+
+Speaking of staff memos, the S E C's Division of Corporation Finance said lending non security crypto into permissionless DeFi pools is not a securities transaction. Like the other recent staff statements, it isn't binding. Still, it lowers one barrier to offering DeFi yield to treasury clients directly from custody. Worth a legal read on whether a policy controlled DeFi lending feature now fits our risk appetite.
+
+Block agreed to pay about nine hundred sixty four million dollars to settle Justice Department charges over Cash App's anti money laundering failures, under a three year deferred prosecution agreement. Prosecutors said Block knew criminals were using the platform for bitcoin transactions and didn't fix it. Enforcement on A M L controls is still heavy, and this is a useful case to cite when we argue for transaction monitoring and Travel Rule investment.
+
+In France, the twenty twenty seven budget passed without the stablecoin swap tax. But a separate bill would tax gains on swaps into certain stablecoins and require reporting when self custodied holdings exceed fifty thousand euros. Reporting thresholds on self custody push holders toward regulated custodians. That's a European acquisition angle, and possibly a reporting feature we'll need.
+
+Last theme, smart contracts and infrastructure. This is where the quantum story lives.
+
+On Bitcoin, Pieter Wuille's revised Waystone proposal dropped a controversial mechanism called Tripwire after community pushback, and now focuses on making stronger cryptography easy to adopt. A competing proposal called Hashstone has divided developers, and a Waystone co author warned it creates systemic risk. Whichever approach wins will decide how our bitcoin wallets migrate. Someone on our side should own tracking both, and model the client facing migration: new address types, sweep costs and timing.
+
+On Ethereum, developers cut twenty proposals from the Hegota fork to focus on post quantum migration, and scheduled two upgrades meant to make wallets quantum safe in twenty twenty seven without moving funds. Crypto firms pushed back on one point: the choice of supported post quantum signature schemes has compliance and cost implications. We should be part of that conversation. Our H S Ms and M P C libraries will only support certain schemes, so engineering should list what our vendors can actually do, and we should consider joining the industry comment.
+
+Base formed a quantum security group with thirty three founding members, including Coinbase, Ledger, Uniswap and Aave, targeting quantum resistant accounts in the first quarter of twenty twenty seven. Canton turned on post quantum signatures as an opt in, with encryption to follow next year. Aptos, Hyperliquid and Bittensor also moved on post quantum signing this week. Canton matters most to us because institutional assets are on it today. Supporting post quantum key types per chain should be on the twenty twenty seven roadmap, with Canton and Base first.
+
+Then the bridges. Gala lost four and a half million dollars after its attacker turned a paused Ethereum bridge back on. The TAC bridge lost an estimated four point nine seven million. An attacker on a DOGE bridge minted an absurd quantity of unbacked tokens and walked away with five million. Initia is still halted after a three and a half million dollar U S D C theft, its third hack in three months. And Metis disclosed a bridge shortfall. Bridged assets carry bridge risk on top of token risk. We should add bridge provenance to asset risk scoring and let clients set limits on bridged token exposure.
+
+Finally, audits. Audited protocols Panoptic and EVAA lost over one and a half million dollars combined and remain paused. And at Hylo, an auditor had downgraded the pricing flaw that later cost depositors nine point nine million dollars, five months before it was exploited. Audited is not a sufficient bar. Our DeFi allowlist criteria should require monitoring, pause controls and incident history, not just an audit report.
+
+Before we wrap, here's the watch list.
+
+Microsoft has promised details on its post quantum rollout in late January. Base's quantum resistant accounts are targeted for the first quarter. Watch whether either Waystone or Hashstone gets to a formal Bitcoin improvement proposal, and which signature schemes Ethereum's Hegota fork settles on. The X R P Ledger pool token fix could take effect as early as December thirty first. The Bullish and Equiniti share bridge is due in early twenty twenty seven, and Kraken's first pre I P O tokens arrive in January. And watch what the new S E C and C F T C commissioners put on the agenda first.
+
+A quick coverage note. There was no direct news from custody competitors this week, meaning Fireblocks, Anchorage, BitGo or Copper. Several company blogs in our feed returned nothing, so if you hear about a competitor move elsewhere, it may not have reached this briefing.
+
+A few numbers to leave you with. More than ten billion dollars stolen in twenty twenty six. About eighteen million lost to bridge and chain exploits this week alone. Nine hundred sixty four million dollars in A M L penalties for Block. And thirty three companies signed up to quantum proof Base.
+
+That's the briefing. Enjoy the holiday week, and I'll see you in the next one.
